@@ -1,5 +1,7 @@
 # VistaMails decks: the automatic per-lead pipeline (live 2026-10-31, hub server)
 
+**Private repo, public links (HARD RULE, Thomas 2026-12-23):** the GitHub repo is always private, the deck links always open for anyone without a login. Needs GitHub Pro on `ThomasTzouridis`. Steps and current status per repo: `Desktop\Presentations\README.md`, section "Private repo, public links".
+
 Thomas 2026-10-31: "This is the perfect presentation ... I want every other lead personalized ... This must be for every single lead."
 So every lead who accepts a connection in a live "VistaMails | <Sender> | 1A|1B" campaign gets a deck in exactly the approved layout
 (`_src/template.html` + `_src/build.py`, frozen; only the lead slots change) before HeyReach message 2 (connect + 3 h + 4 days) sends
